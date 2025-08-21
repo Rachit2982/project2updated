@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Document Q&A Platform",
+  "description": "An application that allows users to upload documents (PDF, DOCX, TXT) and ask questions in plain English to get instant, accurate answers based on the document content.",
+  "requestFramePermissions": []
+}
