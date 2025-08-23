@@ -6,6 +6,10 @@ The system allows users to upload documents, search semantically, and get precis
 
 ---
 
+Project-Link --- https://project2updated.pages.dev/
+
+---
+
 ## 🚀 Features
 - 🔍 **Semantic Search** over uploaded policy documents  
 - 🤖 **Retrieval-Augmented Generation (RAG)** using Gemini API  
