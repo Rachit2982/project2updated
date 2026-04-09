@@ -123,7 +123,7 @@ const App: React.FC = () => {
         </main>
         
         <footer className="text-center mt-8 text-slate-500 text-sm">
-          <p>Powered by Gemini API</p>
+          <p>made by Rachit Saxena</p>
         </footer>
       </div>
     </div>
